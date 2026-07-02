@@ -1,0 +1,12 @@
+[
+  {
+    "question": "What does the FITT principle stand for?",
+    "relevant_sources": ["ergopam.pdf"],
+    "gold_answer": null
+  },
+  {
+    "question": "How is age-predicted max heart rate calculated?",
+    "relevant_sources": ["ergopam.pdf"],
+    "gold_answer": null
+  }
+]
